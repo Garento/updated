@@ -1,0 +1,129 @@
+body {
+    background-color: rgb(22, 22, 22);
+}
+
+.section {
+    position: relative;
+    display: flex;
+    flex-direction: column;   /* sunod-sunod pababa */
+    align-items: center;      /* i-center lahat horizontally */
+    justify-content: center;  /* optional: i-center vertically kung may fixed height */
+}
+
+.name {
+    position: relative;
+    top: 450px; 
+    left: 30px;
+    transform: translateX(-50%); /* i-center horizontally */
+    font-size: 50px;
+    color: white;
+}
+
+.proy {
+    position: relative;
+    height: 280px;
+    width: 280px;
+    top: 60px;
+    left: 50%;
+    transform: translate(-50%);
+    justify-content: center;
+    align-items: center;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.posts {
+    margin-top: 400px;
+    font-size: 40px;
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+
+.lines {
+    display: flex;
+    gap: 100px;
+    color: white;
+    font-size: 70px;
+    list-style: none;
+    margin-top: -40px;
+    justify-content: center;
+    text-align: center;
+}
+
+.images {
+    margin-top: 10px;         /* spacing mula sa lines */
+    display: flex;
+    gap: 10px;
+    justify-content: center;  /* i-center ang mga child images */
+}
+
+.images img {
+    height: 400px;
+    width: 400px;
+}
+
+.images img {
+    height: 400px;
+    width: 400px;
+}
+
+.images .one {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .two {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .three {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .four {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .five {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .six {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .seven {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .eight {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .nine {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .ten {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .eleven {
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.images .twelve {
+    border: 1px solid white;
+    border-radius: 8px;
+}

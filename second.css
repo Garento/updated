@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* para consistent ang sizing */
+}
+
+body {
+    display: flex;
+    background-color: pink;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    position: fixed;
+    top: 45px;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%);
+    font-size: 60px;
+}
+
+.ayban {
+    margin-top: 160px;
+    align-items: center;
+    height: 350px;
+    width: 350px;
+    transition: 0.3s;
+    border: 2px solid black;
+    border-radius: 40px;
+}
+
+.button {
+    top: 550px;
+    left: 680px;
+    color: black;
+    background-color: lightseagreen;
+    position: fixed;
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 8px 30px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    padding: 12px 34px;
+}
+
+.ayban:hover {
+    height: 380px;
+    width: 380px;
+}
